@@ -1,5 +1,6 @@
-# Resources
-<a href="https://www.chessprogramming.org/Main_Page" target="_blank">Chess Programming Wiki</a>
+# External Resources
+* [Chess Programming Wiki](https://www.chessprogramming.org/Main_Page)
+* [Bitboard Viewer](https://tearth.dev/bitboard-viewer/)
 
 # Team
 
