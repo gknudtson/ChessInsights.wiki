@@ -5,5 +5,7 @@ Setup Modules
 
 Test with coverage 
 
-* `pytest -v --cov=./chess_insights --cov-report=html`
+* `pytest -v --cov=chess_insights --cov-report=html`
+
+
 
